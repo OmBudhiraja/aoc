@@ -58,18 +58,14 @@ for (const line of processed) {
 
   if (x1 === x2) {
     for (let i = Math.min(y1, y2); i <= Math.max(y1, y2); i++) {
-      //   console.log({ x1, i, y1, y2 }, 'when x1 = x2');
       matrix[i - smallestY][x1 - smallestX] += 1;
     }
   } else if (y1 === y2) {
     for (let i = Math.min(x1, x2); i <= Math.max(x1, x2); i++) {
-      //   console.log({ x1, y1, i, x2 }, 'when y1= y2');
       matrix[y1 - smallestY][i - smallestX] += 1;
     }
   }
 }
-
-// console.log(matrix);
 
 let totalCount = 0;
 
