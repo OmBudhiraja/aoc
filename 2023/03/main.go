@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"unicode"
 
-	"github.com/ombudhiraja/aoc-2023/utils"
+	"github.com/ombudhiraja/aoc/2023/utils"
 )
 
 type Point struct {

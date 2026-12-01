@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ombudhiraja/aoc-2023/utils"
+	"github.com/ombudhiraja/aoc/2023/utils"
 )
 
 func main() {

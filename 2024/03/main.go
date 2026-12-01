@@ -9,7 +9,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/ombudhiraja/aoc-2024/utils"
+	"github.com/ombudhiraja/aoc/2024/utils"
 )
 
 func main() {

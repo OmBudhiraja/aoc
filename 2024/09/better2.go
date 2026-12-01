@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/ombudhiraja/aoc-2024/utils"
+	"github.com/ombudhiraja/aoc/2024/utils"
 )
 
 type MinHeap []int
